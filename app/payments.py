@@ -16,3 +16,7 @@ def verify_customer(customer):
 
 def record_nin_check(nin, status):
     log.warning("NIN ending %s returned %s", nin[-4:], status)
+
+
+def lookup_customer(customer):
+    log.info("looking up BVN %s", customer.bvn)              # must fix: raw BVN in the logs
