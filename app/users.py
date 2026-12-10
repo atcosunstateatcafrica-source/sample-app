@@ -1,10 +1,10 @@
-import hashlib
+import bcrypt
 
 
 def hash_password(password):
-    return hashlib.md5(password.encode()).hexdigest()       # problem 9
+    return bcrypt.hashpw(password.encode(), bcrypt.gensalt())
 
 
 def save_password(customer, raw_password):
-    customer.password = raw_password                         # problem 10
+    customer.password = hash_password(raw_password)
     customer.save()

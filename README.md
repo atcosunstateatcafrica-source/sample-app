@@ -1,6 +1,6 @@
 # GAD sample app
 
-A tiny, made-up payments app with **15 deliberate compliance problems**, for trying out GAD and GAD Connect.
+A tiny, made-up payments app for trying out GAD and GAD Connect. It started with **15 deliberate compliance problems** (below); they have now been fixed, using the safe patterns GAD recommends.
 It is not meant to run. Never copy this code into a real project.
 
 | # | File | Problem | GAD rule |

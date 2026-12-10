@@ -1,16 +1,18 @@
 import logging
 
+from .security import mask_identifier, mask_pan
+
 log = logging.getLogger(__name__)
 
 
 def charge(req):
-    log.info("charging card %s", req.card_number)          # problem 4
+    log.info("charging card %s", mask_pan(req.card_number))
     return {"status": "pending"}
 
 
 def verify_customer(customer):
-    log.info("verifying BVN %s", customer.bvn)              # problem 5
+    log.info("verifying BVN %s", mask_identifier(customer.bvn))
 
 
 def record_nin_check(nin, status):
-    log.warning(f"NIN {nin} check returned {status}")       # problem 6
+    log.warning("NIN ending %s returned %s", nin[-4:], status)
