@@ -21,4 +21,4 @@ It is not meant to run. Never copy this code into a real project.
 | 14 | app/reports.py | Shell command built from input | GAD-013 |
 | 15 | app/web.py | User text shown as raw HTML | GAD-025 |
 
-The secrets are fake.
+The secrets are fake. yes
