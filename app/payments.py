@@ -19,4 +19,4 @@ def record_nin_check(nin, status):
 
 
 def lookup_customer(customer):
-    log.info("looking up BVN %s", customer.bvn)              # must fix: raw BVN in the logs
+    log.info("looking up BVN %s", mask_identifier(customer.bvn))
