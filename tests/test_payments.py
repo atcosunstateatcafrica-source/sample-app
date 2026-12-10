@@ -1,3 +1,3 @@
-def test_charge_live_card():
-    card = "5399 8312 4567 8901"    # must fix: a real-looking card number in test data
+def test_charge_test_card():
+    card = "4111111111111111"       # the card schemes' published test number, not a real card
     assert card
